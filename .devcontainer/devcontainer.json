@@ -3,7 +3,7 @@
 "customizations": {
   "codespaces": {
     "repositories": {
-        "LOGIN/ndp-lab06-prywatne": {
+        "FaSkiPRO@gmail.com/ndp-lab06-prywatne": {
           "permissions": { "contents": "write" }
         }
       }
